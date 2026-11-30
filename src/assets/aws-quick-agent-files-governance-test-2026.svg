@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Governed AI agents working across business files</title>
+  <desc id="desc">A document, spreadsheet, and presentation connected to an AI agent through permission and approval checkpoints.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071427"/><stop offset="1" stop-color="#123557"/></linearGradient>
+    <linearGradient id="agent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#32d6c4"/><stop offset="1" stop-color="#4e8cff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-opacity=".3"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#8fc8ff"><path d="M0 180H1600M0 450H1600M0 720H1600"/><path d="M320 0V900M800 0V900M1280 0V900"/></g>
+  <g filter="url(#shadow)">
+    <rect x="610" y="285" width="380" height="330" rx="48" fill="#0d223a" stroke="#55dbc8" stroke-width="4"/>
+    <circle cx="800" cy="400" r="72" fill="url(#agent)"/>
+    <circle cx="775" cy="390" r="9" fill="#071427"/><circle cx="825" cy="390" r="9" fill="#071427"/>
+    <path d="M770 435Q800 458 830 435" fill="none" stroke="#071427" stroke-width="10" stroke-linecap="round"/>
+    <rect x="700" y="515" width="200" height="44" rx="22" fill="#173b58" stroke="#8fc8ff"/>
+    <text x="800" y="544" text-anchor="middle" fill="#e9f6ff" font-family="Arial,sans-serif" font-size="22">AI AGENT</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="120" y="180" width="320" height="410" rx="26" fill="#f5f8fc"/>
+    <path d="M355 180v90h85" fill="#cfe0f5"/>
+    <rect x="175" y="315" width="210" height="18" rx="9" fill="#3a6d9d"/><rect x="175" y="365" width="180" height="14" rx="7" fill="#9ab2ca"/><rect x="175" y="405" width="210" height="14" rx="7" fill="#9ab2ca"/><rect x="175" y="445" width="155" height="14" rx="7" fill="#9ab2ca"/>
+    <text x="280" y="535" text-anchor="middle" fill="#173b58" font-family="Arial,sans-serif" font-size="26" font-weight="700">DOC</text>
+    <rect x="1160" y="135" width="320" height="315" rx="26" fill="#f5f8fc"/>
+    <g fill="#67b8a7"><rect x="1215" y="205" width="75" height="55"/><rect x="1300" y="205" width="75" height="55"/><rect x="1385" y="205" width="40" height="55"/></g>
+    <g fill="#bddbd5"><rect x="1215" y="270" width="75" height="55"/><rect x="1300" y="270" width="75" height="55"/><rect x="1385" y="270" width="40" height="55"/></g>
+    <text x="1320" y="390" text-anchor="middle" fill="#173b58" font-family="Arial,sans-serif" font-size="26" font-weight="700">SHEET</text>
+    <rect x="1160" y="535" width="320" height="230" rx="26" fill="#f5f8fc"/>
+    <rect x="1215" y="590" width="210" height="32" rx="8" fill="#6b82c8"/><rect x="1215" y="645" width="130" height="70" rx="10" fill="#c7d1ee"/><circle cx="1390" cy="680" r="38" fill="#f3ad67"/>
+    <text x="1320" y="742" text-anchor="middle" fill="#173b58" font-family="Arial,sans-serif" font-size="26" font-weight="700">SLIDE</text>
+  </g>
+  <g fill="none" stroke="#55dbc8" stroke-width="8" stroke-linecap="round"><path d="M440 385H575"/><path d="M1025 365H1160"/><path d="M1025 570H1160"/></g>
+  <g fill="#55dbc8"><path d="M565 365l35 20-35 20z"/><path d="M1150 345l35 20-35 20z"/><path d="M1150 550l35 20-35 20z"/></g>
+  <g transform="translate(515 675)"><rect width="570" height="100" rx="28" fill="#0d223a" stroke="#f2c75c" stroke-width="3"/><path d="M54 50l18 18 34-38" fill="none" stroke="#f2c75c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><text x="320" y="61" text-anchor="middle" fill="#f6f9fc" font-family="Arial,sans-serif" font-size="28" font-weight="700">PERMISSIONS • REVIEW • RECOVERY</text></g>
+</svg>
