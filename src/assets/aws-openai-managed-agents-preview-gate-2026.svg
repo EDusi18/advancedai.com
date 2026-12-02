@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Managed agent preview gate</title>
+<desc id="desc">A central agent node passes through identity, tools, evidence, and cost gates before production</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081525"/><stop offset="1" stop-color="#153b55"/></linearGradient>
+  <linearGradient id="gate" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#51d4c7"/><stop offset="1" stop-color="#77a7ff"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g opacity=".16" stroke="#9ed8ff" stroke-width="2"><path d="M0 180h1600M0 450h1600M0 720h1600"/><path d="M250 0v900M800 0v900M1350 0v900"/></g>
+<text x="110" y="130" fill="#eaf6ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">MANAGED AGENT</text>
+<text x="110" y="190" fill="#9fc1d7" font-family="Arial, sans-serif" font-size="30">Public preview requires operating gates</text>
+<g filter="url(#shadow)">
+  <rect x="115" y="300" width="270" height="270" rx="42" fill="#102c43" stroke="#6dd7cf" stroke-width="4"/>
+  <circle cx="250" cy="405" r="62" fill="#1d5369" stroke="#8fe5dc" stroke-width="5"/>
+  <path d="M215 405h70M250 370v70" stroke="#e8ffff" stroke-width="12" stroke-linecap="round"/>
+  <text x="250" y="520" text-anchor="middle" fill="#eaf6ff" font-family="Arial, sans-serif" font-size="28" font-weight="700">AGENT</text>
+</g>
+<path d="M400 435h985" stroke="url(#gate)" stroke-width="12" stroke-linecap="round"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" filter="url(#shadow)">
+  <g><rect x="480" y="275" width="210" height="320" rx="28" fill="#102c43" stroke="#53d4c8" stroke-width="4"/><circle cx="585" cy="385" r="38" fill="#53d4c8"/><path d="M565 387l15 15 30-38" fill="none" stroke="#082031" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="585" y="505" fill="#eaf6ff" font-size="27" font-weight="700">IDENTITY</text></g>
+  <g><rect x="725" y="275" width="210" height="320" rx="28" fill="#102c43" stroke="#63c0e8" stroke-width="4"/><path d="M795 350h70v70h-70z" fill="none" stroke="#63c0e8" stroke-width="10"/><path d="M812 385h36" stroke="#eaf6ff" stroke-width="8"/><text x="830" y="505" fill="#eaf6ff" font-size="27" font-weight="700">TOOLS</text></g>
+  <g><rect x="970" y="275" width="210" height="320" rx="28" fill="#102c43" stroke="#6daef5" stroke-width="4"/><path d="M1030 345h90v105h-90z" fill="none" stroke="#6daef5" stroke-width="9"/><path d="M1048 375h54M1048 400h54M1048 425h38" stroke="#eaf6ff" stroke-width="7"/><text x="1075" y="505" fill="#eaf6ff" font-size="27" font-weight="700">EVIDENCE</text></g>
+  <g><rect x="1215" y="275" width="210" height="320" rx="28" fill="#102c43" stroke="#7b94ff" stroke-width="4"/><circle cx="1320" cy="397" r="54" fill="none" stroke="#7b94ff" stroke-width="9"/><text x="1320" y="415" fill="#eaf6ff" font-size="50" font-weight="700">$</text><text x="1320" y="505" fill="#eaf6ff" font-size="27" font-weight="700">FULL COST</text></g>
+</g>
+<rect x="105" y="700" width="1390" height="95" rx="24" fill="#0d263a" stroke="#3d7292" stroke-width="2"/>
+<text x="800" y="762" text-anchor="middle" fill="#d9edf7" font-family="Arial, sans-serif" font-size="31">Test the workflow before trusting the label</text>
+</svg>
