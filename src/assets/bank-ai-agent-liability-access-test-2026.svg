@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Bank AI-agent liability access test</title>
+<desc id="desc">An AI agent approaches a bank account through read-only, approval, and liability control gates</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071622"/><stop offset="1" stop-color="#173d48"/></linearGradient>
+  <linearGradient id="path" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#55d8c2"/><stop offset="1" stop-color="#f2b75d"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".34"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g opacity=".1" stroke="#bcecff" stroke-width="2"><path d="M0 180h1600M0 450h1600M0 720h1600"/><path d="M270 0v900M800 0v900M1330 0v900"/></g>
+<text x="100" y="118" fill="#f1fbff" font-family="Arial, sans-serif" font-size="50" font-weight="700">FINANCIAL ACCESS IS A LIABILITY DECISION</text>
+<text x="100" y="176" fill="#b8d7df" font-family="Arial, sans-serif" font-size="29">Read first. Approve writes. Preserve evidence.</text>
+<g filter="url(#shadow)" font-family="Arial, sans-serif">
+  <rect x="90" y="285" width="330" height="330" rx="36" fill="#102e3b" stroke="#55d8c2" stroke-width="5"/>
+  <circle cx="255" cy="405" r="70" fill="#174956" stroke="#78e7d5" stroke-width="5"/>
+  <circle cx="235" cy="390" r="12" fill="#ecfffb"/><circle cx="275" cy="390" r="12" fill="#ecfffb"/>
+  <path d="M215 430q40 34 80 0" fill="none" stroke="#ecfffb" stroke-width="8" stroke-linecap="round"/>
+  <path d="M180 495h150" stroke="#78e7d5" stroke-width="8" stroke-linecap="round"/>
+  <text x="255" y="560" text-anchor="middle" fill="#efffff" font-size="29" font-weight="700">AI AGENT</text>
+  <rect x="525" y="245" width="550" height="410" rx="38" fill="#0d2b36" stroke="#7dc9d2" stroke-width="5"/>
+  <text x="800" y="310" text-anchor="middle" fill="#efffff" font-size="31" font-weight="700">ACCESS GATES</text>
+  <g fill="#173f49" stroke-width="4"><rect x="585" y="350" width="430" height="70" rx="18" stroke="#55d8c2"/><rect x="585" y="460" width="430" height="70" rx="18" stroke="#7dc9d2"/><rect x="585" y="570" width="430" height="70" rx="18" stroke="#f2b75d"/></g>
+  <g fill="#f3ffff" font-size="25" text-anchor="middle"><text x="800" y="394">READ-ONLY SCOPE</text><text x="800" y="504">HUMAN APPROVAL + LIMITS</text><text x="800" y="614">LOGS + DISPUTE PROCESS</text></g>
+  <rect x="1180" y="285" width="330" height="330" rx="36" fill="#243743" stroke="#f2b75d" stroke-width="5"/>
+  <path d="M1260 430h170M1295 430v105M1395 430v105M1250 535h190M1280 385l65-45 65 45z" fill="none" stroke="#fff0d5" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1345" y="580" text-anchor="middle" fill="#fff6e7" font-size="29" font-weight="700">BANK ACCOUNT</text>
+</g>
+<path d="M440 450h65M1095 450h65" stroke="url(#path)" stroke-width="12" stroke-linecap="round"/>
+<path d="M485 430l30 20-30 20M1140 430l30 20-30 20" fill="none" stroke="#80dad4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="120" y="735" width="1360" height="82" rx="23" fill="#0d2934" stroke="#477482" stroke-width="2"/>
+<text x="800" y="787" text-anchor="middle" fill="#dceff3" font-family="Arial, sans-serif" font-size="27">Authentication · scope · approval · revocation · evidence · liability</text>
+</svg>
