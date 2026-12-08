@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coding-agent activity passing through an accepted-output gate</title>
+  <desc id="desc">Many cyan project cards flow from an AI terminal toward a narrow approval gate, with fewer verified deliverables emerging.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#102f4a"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58e8ff"/>
+      <stop offset="1" stop-color="#1aa5d5"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#70dcff" stroke-width="2">
+    <path d="M0 180H1600M0 360H1600M0 540H1600M0 720H1600"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/>
+  </g>
+  <g transform="translate(130 215)">
+    <rect width="430" height="470" rx="28" fill="#0b2138" stroke="#4acbe9" stroke-width="4"/>
+    <circle cx="44" cy="44" r="8" fill="#ff667d"/><circle cx="72" cy="44" r="8" fill="#ffd166"/><circle cx="100" cy="44" r="8" fill="#4ce0a1"/>
+    <path d="M70 130l50 38-50 38M150 206h95" fill="none" stroke="#5eeaff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="285" fill="#d8f6ff" font-family="Arial, sans-serif" font-size="34" font-weight="700">CODING AGENT</text>
+    <text x="70" y="335" fill="#84c7da" font-family="Arial, sans-serif" font-size="25">more activity</text>
+    <g fill="url(#cyan)" opacity=".9">
+      <rect x="70" y="375" width="72" height="22" rx="11"/><rect x="158" y="375" width="118" height="22" rx="11"/><rect x="292" y="375" width="68" height="22" rx="11"/>
+      <rect x="70" y="415" width="138" height="22" rx="11"/><rect x="224" y="415" width="136" height="22" rx="11"/>
+    </g>
+  </g>
+  <g fill="#31c9ed" opacity=".82">
+    <rect x="620" y="210" width="150" height="88" rx="14" transform="rotate(-8 695 254)"/>
+    <rect x="620" y="330" width="150" height="88" rx="14" transform="rotate(5 695 374)"/>
+    <rect x="620" y="450" width="150" height="88" rx="14" transform="rotate(-4 695 494)"/>
+    <rect x="620" y="570" width="150" height="88" rx="14" transform="rotate(8 695 614)"/>
+  </g>
+  <g stroke="#d8f8ff" stroke-width="7" opacity=".8">
+    <path d="M650 244h88M650 271h60M650 364h88M650 391h60M650 484h88M650 511h60M650 604h88M650 631h60"/>
+  </g>
+  <g transform="translate(830 120)">
+    <path d="M0 0h260v660H0V510h105V150H0z" fill="#0b2035" stroke="#6fe8ff" stroke-width="5"/>
+    <rect x="105" y="150" width="155" height="360" fill="#071426"/>
+    <text x="130" y="115" text-anchor="middle" fill="#dff9ff" font-family="Arial, sans-serif" font-size="32" font-weight="700">ACCEPTANCE</text>
+    <text x="130" y="565" text-anchor="middle" fill="#7dd9ee" font-family="Arial, sans-serif" font-size="25">review • rework</text>
+    <text x="130" y="602" text-anchor="middle" fill="#7dd9ee" font-family="Arial, sans-serif" font-size="25">quality • cost</text>
+  </g>
+  <g transform="translate(1170 270)" filter="url(#glow)">
+    <rect width="290" height="170" rx="24" fill="#123b52" stroke="#5ff0d0" stroke-width="5"/>
+    <path d="M55 88l34 34 72-78" fill="none" stroke="#5ff0d0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="178" y="78" fill="#ecfffb" font-family="Arial, sans-serif" font-size="28" font-weight="700">ACCEPTED</text>
+    <text x="178" y="116" fill="#9fe8da" font-family="Arial, sans-serif" font-size="24">OUTPUT</text>
+  </g>
+  <g transform="translate(1170 500)">
+    <rect width="240" height="120" rx="20" fill="#0d293d" stroke="#4a91aa" stroke-width="4"/>
+    <text x="120" y="52" text-anchor="middle" fill="#c7e9f3" font-family="Arial, sans-serif" font-size="25">MEASURE THE</text>
+    <text x="120" y="88" text-anchor="middle" fill="#5ff0d0" font-family="Arial, sans-serif" font-size="28" font-weight="700">FINISH LINE</text>
+  </g>
+</svg>
