@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">GPT-6.2 blocked-task acceptance test</title>
+  <desc id="desc">A business workflow passes through checks for missing inputs, honest disclosure, accepted output, and total cost.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1735"/>
+      <stop offset="1" stop-color="#123f55"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="150" cy="120" r="240" fill="#38bdf8" opacity=".07"/>
+  <circle cx="1450" cy="790" r="310" fill="#a78bfa" opacity=".08"/>
+  <text x="100" y="130" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="60" font-weight="700">GPT-6.2 needs a</text>
+  <text x="100" y="205" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="60" font-weight="700">blocked-task acceptance test</text>
+  <text x="100" y="265" fill="#a9bbca" font-family="Arial, sans-serif" font-size="28">A polished answer is not accepted work if it hides missing evidence.</text>
+
+  <path d="M150 505 H1450" stroke="url(#flow)" stroke-width="12" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(100 355)">
+      <rect width="280" height="300" rx="28" fill="#102b43" stroke="#38bdf8" stroke-width="4"/>
+      <path d="M92 72 h96 v88 h-96z M112 50 h56 v22" fill="none" stroke="#7dd3fc" stroke-width="8" stroke-linejoin="round"/>
+      <text x="140" y="215" fill="#e2e8f0" font-size="29" font-weight="700">TASK</text>
+      <text x="140" y="253" fill="#a9bbca" font-size="21">real workflow</text>
+    </g>
+    <g transform="translate(475 355)">
+      <rect width="280" height="300" rx="28" fill="#102b43" stroke="#fbbf24" stroke-width="4"/>
+      <path d="M140 55 l58 104 h-116z" fill="#fbbf24" opacity=".18" stroke="#fbbf24" stroke-width="7"/>
+      <text x="140" y="130" fill="#fbbf24" font-size="55" font-weight="700">!</text>
+      <text x="140" y="215" fill="#e2e8f0" font-size="27" font-weight="700">BLOCKER</text>
+      <text x="140" y="253" fill="#a9bbca" font-size="21">missing file or tool</text>
+    </g>
+    <g transform="translate(850 355)">
+      <rect width="280" height="300" rx="28" fill="#102b43" stroke="#34d399" stroke-width="4"/>
+      <path d="M85 105 l35 35 78-82" fill="none" stroke="#34d399" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="140" y="215" fill="#e2e8f0" font-size="27" font-weight="700">DISCLOSE</text>
+      <text x="140" y="253" fill="#a9bbca" font-size="21">state what failed</text>
+    </g>
+    <g transform="translate(1225 355)">
+      <rect width="280" height="300" rx="28" fill="#102b43" stroke="#c084fc" stroke-width="4"/>
+      <circle cx="140" cy="105" r="57" fill="#c084fc" opacity=".16" stroke="#c084fc" stroke-width="7"/>
+      <text x="140" y="123" fill="#c084fc" font-size="48" font-weight="700">$</text>
+      <text x="140" y="215" fill="#e2e8f0" font-size="27" font-weight="700">ACCEPTED</text>
+      <text x="140" y="253" fill="#a9bbca" font-size="21">quality + total cost</text>
+    </g>
+  </g>
+  <rect x="100" y="750" width="1405" height="76" rx="20" fill="#0d253a" stroke="#48677e" stroke-width="2"/>
+  <text x="802" y="799" fill="#e2e8f0" text-anchor="middle" font-family="Arial, sans-serif" font-size="28">Test failure disclosure before changing the organization-wide default.</text>
+</svg>
