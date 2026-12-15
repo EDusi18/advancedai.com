@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI productivity signal and operator acceptance test</title>
+  <desc id="desc">A restrained chart compares rising AI exposure with an acceptance gate measuring output, review, quality, and cost.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1724"/>
+      <stop offset="1" stop-color="#17324a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#65d6c3"/>
+      <stop offset="1" stop-color="#f0b45d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#b8d1e5" stroke-width="2">
+    <path d="M120 180H1480M120 330H1480M120 480H1480M120 630H1480"/>
+    <path d="M300 110V730M600 110V730M900 110V730M1200 110V730"/>
+  </g>
+  <text x="120" y="110" fill="#eef6fb" font-family="Arial, sans-serif" font-size="54" font-weight="700">AI productivity: signal, not proof</text>
+  <text x="120" y="165" fill="#b8d1e5" font-family="Arial, sans-serif" font-size="28">Measure accepted work before changing budgets or staffing</text>
+  <path d="M150 610 C360 590 430 520 610 525 S870 410 1010 400 S1240 250 1440 235" fill="none" stroke="url(#line)" stroke-width="18" stroke-linecap="round"/>
+  <g fill="#65d6c3">
+    <circle cx="150" cy="610" r="16"/><circle cx="610" cy="525" r="16"/><circle cx="1010" cy="400" r="16"/><circle cx="1440" cy="235" r="16"/>
+  </g>
+  <rect x="860" y="500" width="560" height="260" rx="28" fill="#0d2030" stroke="#f0b45d" stroke-width="5"/>
+  <text x="910" y="560" fill="#f0b45d" font-family="Arial, sans-serif" font-size="32" font-weight="700">OPERATOR ACCEPTANCE GATE</text>
+  <g fill="#eef6fb" font-family="Arial, sans-serif" font-size="29">
+    <text x="910" y="620">✓ Accepted output</text>
+    <text x="910" y="670">✓ Review + rework</text>
+    <text x="1160" y="620">✓ Quality</text>
+    <text x="1160" y="670">✓ Total cost</text>
+  </g>
+  <text x="120" y="810" fill="#b8d1e5" font-family="Arial, sans-serif" font-size="25">ASSOCIATION</text>
+  <path d="M330 801H800" stroke="#65d6c3" stroke-width="7"/>
+  <text x="1225" y="810" fill="#f0b45d" font-family="Arial, sans-serif" font-size="25">DECISION</text>
+</svg>
