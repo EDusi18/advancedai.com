@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-agent speed and cost comparison</title>
+  <desc id="desc">An operator dashboard compares one AI agent with a coordinated agent team across elapsed time, total cost, and accepted output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#12304a"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36d6e7"/>
+      <stop offset="1" stop-color="#6af7c7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#77cfe0" stroke-width="2">
+    <path d="M0 160H1600M0 300H1600M0 440H1600M0 580H1600M0 720H1600"/>
+    <path d="M200 0V900M460 0V900M720 0V900M980 0V900M1240 0V900"/>
+  </g>
+  <text x="120" y="145" fill="#f2fbff" font-family="Arial, sans-serif" font-size="58" font-weight="700">MULTI-AGENT SPEED TEST</text>
+  <text x="123" y="205" fill="#a9cbd8" font-family="Arial, sans-serif" font-size="28">Measure elapsed time, total cost, and accepted output</text>
+
+  <g transform="translate(125 300)">
+    <rect width="560" height="390" rx="30" fill="#0c2034" stroke="#31546b" stroke-width="3"/>
+    <text x="45" y="65" fill="#d8eef5" font-family="Arial, sans-serif" font-size="30" font-weight="700">ONE AGENT</text>
+    <circle cx="280" cy="175" r="62" fill="#163c57" stroke="#4cb9d3" stroke-width="5"/>
+    <circle cx="280" cy="175" r="18" fill="#7de8f5" filter="url(#glow)"/>
+    <path d="M280 237V275M245 275H315" stroke="#4cb9d3" stroke-width="7" stroke-linecap="round"/>
+    <text x="45" y="335" fill="#8eb3c1" font-family="Arial, sans-serif" font-size="25">Simple coordination</text>
+  </g>
+
+  <g transform="translate(915 300)">
+    <rect width="560" height="390" rx="30" fill="#0c2034" stroke="#3c766f" stroke-width="3"/>
+    <text x="45" y="65" fill="#d8eef5" font-family="Arial, sans-serif" font-size="30" font-weight="700">AGENT TEAM</text>
+    <g stroke="#4ee1cc" stroke-width="4" opacity="0.85">
+      <path d="M280 165L165 115M280 165L395 115M280 165L165 235M280 165L395 235"/>
+    </g>
+    <g fill="#173f4d" stroke="#62efd5" stroke-width="4">
+      <circle cx="280" cy="165" r="48"/>
+      <circle cx="165" cy="115" r="35"/>
+      <circle cx="395" cy="115" r="35"/>
+      <circle cx="165" cy="235" r="35"/>
+      <circle cx="395" cy="235" r="35"/>
+    </g>
+    <g fill="#8ff9e5">
+      <circle cx="280" cy="165" r="13"/><circle cx="165" cy="115" r="10"/>
+      <circle cx="395" cy="115" r="10"/><circle cx="165" cy="235" r="10"/>
+      <circle cx="395" cy="235" r="10"/>
+    </g>
+    <text x="45" y="335" fill="#8eb3c1" font-family="Arial, sans-serif" font-size="25">Faster when work separates</text>
+  </g>
+
+  <g transform="translate(730 355)">
+    <path d="M0 90H140" stroke="url(#cyan)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M110 55L150 90L110 125" fill="none" stroke="#6af7c7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="8" y="175" fill="#f0bd68" font-family="Arial, sans-serif" font-size="24" font-weight="700">SPEED ≠ EFFICIENCY</text>
+  </g>
+
+  <g transform="translate(120 765)" font-family="Arial, sans-serif" font-size="24">
+    <rect width="1360" height="76" rx="20" fill="#091a2a" stroke="#29485d" stroke-width="2"/>
+    <circle cx="55" cy="38" r="12" fill="#57e8d2"/><text x="82" y="47" fill="#d2e9f0">Accepted output</text>
+    <circle cx="395" cy="38" r="12" fill="#4ec7e3"/><text x="422" y="47" fill="#d2e9f0">Elapsed time</text>
+    <circle cx="705" cy="38" r="12" fill="#f0bd68"/><text x="732" y="47" fill="#d2e9f0">All-attempt cost</text>
+    <circle cx="1070" cy="38" r="12" fill="#d77edb"/><text x="1097" y="47" fill="#d2e9f0">Review burden</text>
+  </g>
+</svg>
