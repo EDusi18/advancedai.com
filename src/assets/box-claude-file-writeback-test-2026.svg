@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Controlled enterprise file writeback workflow</title>
+  <desc id="desc">A blue enterprise content workflow showing source files moving through an AI editing stage, a human review gate, and an approved versioned destination.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07162b"/><stop offset="1" stop-color="#173b59"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#184765"/><stop offset="1" stop-color="#0b263d"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".15" stroke="#63d7ff" stroke-width="2"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M500 0V900M800 0V900M1100 0V900M1400 0V900"/></g>
+  <text x="150" y="150" fill="#eaf8ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">CONTROLLED FILE WRITEBACK</text>
+  <text x="150" y="203" fill="#9bdcf4" font-family="Arial, sans-serif" font-size="27">READ • EDIT • REVIEW • VERSION</text>
+  <g transform="translate(140 300)">
+    <rect width="310" height="250" rx="28" fill="url(#card)" stroke="#55cfff" stroke-width="3"/>
+    <path d="M85 55h105l40 40v100H85z" fill="#0b2034" stroke="#55cfff" stroke-width="6"/><path d="M190 55v40h40" fill="none" stroke="#55cfff" stroke-width="6"/>
+    <text x="155" y="220" text-anchor="middle" fill="#eaf8ff" font-family="Arial, sans-serif" font-size="28" font-weight="700">SOURCE FILES</text>
+  </g>
+  <path d="M470 425H600" stroke="#55cfff" stroke-width="9"/><path d="M600 425l-28-20v40z" fill="#55cfff"/>
+  <g transform="translate(575 300)">
+    <rect width="310" height="250" rx="28" fill="url(#card)" stroke="#9b8cff" stroke-width="3"/>
+    <circle cx="155" cy="105" r="55" fill="none" stroke="#9b8cff" stroke-width="8" filter="url(#glow)"/><path d="M125 105h60M155 75v60" stroke="#9b8cff" stroke-width="7"/>
+    <text x="155" y="220" text-anchor="middle" fill="#f3efff" font-family="Arial, sans-serif" font-size="28" font-weight="700">AI EDIT</text>
+  </g>
+  <path d="M905 425H1035" stroke="#f0b84f" stroke-width="9"/><path d="M1035 425l-28-20v40z" fill="#f0b84f"/>
+  <g transform="translate(1010 300)">
+    <rect width="310" height="250" rx="28" fill="url(#card)" stroke="#f0b84f" stroke-width="3"/>
+    <path d="M155 48l55 30v55c0 45-29 75-55 91-26-16-55-46-55-91V78z" fill="#0b2034" stroke="#f0b84f" stroke-width="7" filter="url(#glow)"/><path d="M130 127l18 19 36-44" fill="none" stroke="#f0b84f" stroke-width="8"/>
+    <text x="155" y="220" text-anchor="middle" fill="#fff7e8" font-family="Arial, sans-serif" font-size="28" font-weight="700">HUMAN REVIEW</text>
+  </g>
+  <path d="M1165 570V660H770" fill="none" stroke="#62e3a2" stroke-width="9"/><path d="M770 660l28-20v40z" fill="#62e3a2"/>
+  <g transform="translate(460 610)">
+    <rect width="310" height="155" rx="28" fill="#0a2237" stroke="#62e3a2" stroke-width="3"/>
+    <circle cx="70" cy="65" r="29" fill="none" stroke="#62e3a2" stroke-width="7"/><path d="M55 65l12 13 21-27" fill="none" stroke="#62e3a2" stroke-width="7"/>
+    <text x="180" y="58" text-anchor="middle" fill="#edfff6" font-family="Arial, sans-serif" font-size="26" font-weight="700">APPROVED</text>
+    <text x="180" y="96" text-anchor="middle" fill="#a7e8c6" font-family="Arial, sans-serif" font-size="22">versioned + recoverable</text>
+  </g>
+  <rect x="1030" y="640" width="360" height="95" rx="20" fill="#091e31" stroke="#315d76" stroke-width="2"/>
+  <text x="1210" y="680" text-anchor="middle" fill="#9bdcf4" font-family="Arial, sans-serif" font-size="22">TEST BOUNDARY</text>
+  <text x="1210" y="713" text-anchor="middle" fill="#eaf8ff" font-family="Arial, sans-serif" font-size="20">separate output folder</text>
+</svg>
