@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Gemini Helium cost per accepted task comparison</title>
+  <desc id="desc">A dark blue operator dashboard compares workflow speed, accepted output, and total cost before a rollout decision.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07172b"/><stop offset="1" stop-color="#173d59"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#194b68"/><stop offset="1" stop-color="#0a263d"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".14" stroke="#5fd7ff" stroke-width="2"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M500 0V900M800 0V900M1100 0V900M1400 0V900"/></g>
+  <text x="140" y="145" fill="#effaff" font-family="Arial, sans-serif" font-size="56" font-weight="700">GEMINI HELIUM</text>
+  <text x="140" y="205" fill="#9ddff5" font-family="Arial, sans-serif" font-size="30">TEST COST PER ACCEPTED TASK</text>
+  <g transform="translate(135 295)">
+    <rect width="390" height="330" rx="30" fill="url(#panel)" stroke="#5fd7ff" stroke-width="3"/>
+    <circle cx="195" cy="125" r="75" fill="none" stroke="#5fd7ff" stroke-width="9" filter="url(#glow)"/>
+    <path d="M195 72v55l42 25" fill="none" stroke="#eaf9ff" stroke-width="10" stroke-linecap="round"/>
+    <text x="195" y="250" text-anchor="middle" fill="#effaff" font-family="Arial, sans-serif" font-size="31" font-weight="700">ELAPSED TIME</text>
+    <text x="195" y="292" text-anchor="middle" fill="#9ddff5" font-family="Arial, sans-serif" font-size="24">speed has value sometimes</text>
+  </g>
+  <g transform="translate(605 295)">
+    <rect width="390" height="330" rx="30" fill="url(#panel)" stroke="#65e4a5" stroke-width="3"/>
+    <circle cx="195" cy="125" r="75" fill="none" stroke="#65e4a5" stroke-width="9" filter="url(#glow)"/>
+    <path d="M153 125l29 31 58-68" fill="none" stroke="#edfff6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="195" y="250" text-anchor="middle" fill="#effff7" font-family="Arial, sans-serif" font-size="31" font-weight="700">ACCEPTED OUTPUT</text>
+    <text x="195" y="292" text-anchor="middle" fill="#abeccc" font-family="Arial, sans-serif" font-size="24">quality gate held constant</text>
+  </g>
+  <g transform="translate(1075 295)">
+    <rect width="390" height="330" rx="30" fill="url(#panel)" stroke="#f2bc55" stroke-width="3"/>
+    <circle cx="195" cy="125" r="75" fill="none" stroke="#f2bc55" stroke-width="9" filter="url(#glow)"/>
+    <text x="195" y="148" text-anchor="middle" fill="#fff8e7" font-family="Arial, sans-serif" font-size="68" font-weight="700">$</text>
+    <text x="195" y="250" text-anchor="middle" fill="#fff8e7" font-family="Arial, sans-serif" font-size="31" font-weight="700">ALL-ATTEMPT COST</text>
+    <text x="195" y="292" text-anchor="middle" fill="#f6d58f" font-family="Arial, sans-serif" font-size="24">tokens + tools + review</text>
+  </g>
+  <path d="M330 690H1270" stroke="#496d83" stroke-width="8"/>
+  <circle cx="800" cy="690" r="58" fill="#0a2338" stroke="#b299ff" stroke-width="7" filter="url(#glow)"/>
+  <path d="M775 690l17 18 34-40" fill="none" stroke="#dcd2ff" stroke-width="9" stroke-linecap="round"/>
+  <text x="800" y="800" text-anchor="middle" fill="#effaff" font-family="Arial, sans-serif" font-size="29" font-weight="700">MATCHED WORKFLOW TEST</text>
+</svg>
