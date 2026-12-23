@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Claude runtime contract with effort and fallback controls</title>
+  <desc id="desc">A requested AI model passes through effort and fallback control gates before producing a verified business output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101828"/><stop offset="1" stop-color="#28334d"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2a86b"/><stop offset="1" stop-color="#78d9c6"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#d8e2ff" stroke-width="2"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/><path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g>
+  <text x="800" y="105" fill="#f3f6ff" font-family="Arial, sans-serif" font-size="46" font-weight="700" text-anchor="middle">THE MODEL NAME IS NOT THE WHOLE RUNTIME</text>
+  <path d="M265 450H1335" stroke="url(#flow)" stroke-width="18" stroke-linecap="round" filter="url(#glow)"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(275 450)"><circle r="120" fill="#3b2a33" stroke="#f2a86b" stroke-width="9"/><text y="-10" fill="#fff2e8" font-size="34" font-weight="700">REQUESTED</text><text y="38" fill="#ffd1ad" font-size="32">MODEL 5.6</text></g>
+    <g transform="translate(650 450)"><rect x="-125" y="-145" width="250" height="290" rx="34" fill="#243756" stroke="#90b8ff" stroke-width="9"/><text y="-70" fill="#dce9ff" font-size="31" font-weight="700">EFFORT</text><path d="M-65 15H65M-65 55H35M-65 95H5" stroke="#90b8ff" stroke-width="18" stroke-linecap="round"/><text y="-20" fill="#b9d1ff" font-size="24">LOW → MAX</text></g>
+    <g transform="translate(1000 450)"><path d="M0 -145L135 -70V78L0 150 -135 78V-70Z" fill="#423348" stroke="#d79bd4" stroke-width="9"/><text y="-46" fill="#f8def7" font-size="30" font-weight="700">FALLBACK</text><path d="M-52 32C-20-20 34-20 64 5" fill="none" stroke="#f0b8ed" stroke-width="17" stroke-linecap="round"/><path d="M62 4L34-5 49 25Z" fill="#f0b8ed"/><text y="92" fill="#f1cbed" font-size="23">SERVING MODEL</text></g>
+    <g transform="translate(1335 450)"><circle r="120" fill="#203d3c" stroke="#78d9c6" stroke-width="9"/><path d="M-55 2L-10 48 67-48" fill="none" stroke="#87efd8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><text y="94" fill="#d9fff7" font-size="25" font-weight="700">VERIFIED OUTPUT</text></g>
+    <text x="800" y="790" fill="#cbd7ef" font-size="31">PIN SETTINGS • LOG ROUTING • MEASURE ACCEPTED WORK</text>
+  </g>
+</svg>
