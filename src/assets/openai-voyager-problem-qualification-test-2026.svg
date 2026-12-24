@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAI Voyager problem qualification</title>
+  <desc id="desc">A complex engineering problem moves through verification, authority, and cost gates toward a controlled frontier AI experiment.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset="0.55" stop-color="#102746"/>
+      <stop offset="1" stop-color="#103b4b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56d7ff" stop-opacity="0.2"/>
+      <stop offset="0.5" stop-color="#56d7ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#7cf7c6" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.17" stroke="#8ac9df" stroke-width="2">
+    <path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600"/>
+    <path d="M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/>
+  </g>
+  <g transform="translate(105 215)">
+    <path d="M0 235h125" stroke="url(#beam)" stroke-width="18" stroke-linecap="round" filter="url(#glow)"/>
+    <g fill="#112d4e" stroke="#62d5f4" stroke-width="4">
+      <path d="M5 145l55-95 110 0 55 95-55 95H60z"/>
+      <circle cx="70" cy="126" r="19"/>
+      <circle cx="151" cy="101" r="14"/>
+      <circle cx="146" cy="176" r="23"/>
+      <path d="M83 122l54-17M82 137l46 31M150 116l-2 37"/>
+    </g>
+  </g>
+  <g transform="translate(365 145)">
+    <path d="M0 305h760" stroke="url(#beam)" stroke-width="16" stroke-linecap="round" filter="url(#glow)"/>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+      <g transform="translate(0 0)">
+        <rect width="220" height="610" rx="34" fill="#0d223d" stroke="#5ed7f7" stroke-width="4"/>
+        <circle cx="110" cy="305" r="66" fill="#153a58" stroke="#7be3ff" stroke-width="5"/>
+        <path d="M77 306l22 23 47-55" fill="none" stroke="#7cf7c6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="110" y="105" fill="#d9f6ff" font-size="29" font-weight="700">VERIFY</text>
+        <text x="110" y="535" fill="#88aec2" font-size="20">Acceptance test</text>
+      </g>
+      <g transform="translate(270 0)">
+        <rect width="220" height="610" rx="34" fill="#0d223d" stroke="#5ed7f7" stroke-width="4"/>
+        <circle cx="110" cy="305" r="66" fill="#153a58" stroke="#7be3ff" stroke-width="5"/>
+        <path d="M81 323v-36a29 29 0 0 1 58 0v36M71 323h78v61H71z" fill="none" stroke="#7cf7c6" stroke-width="10" stroke-linejoin="round"/>
+        <text x="110" y="105" fill="#d9f6ff" font-size="29" font-weight="700">AUTHORITY</text>
+        <text x="110" y="535" fill="#88aec2" font-size="20">Data and tools</text>
+      </g>
+      <g transform="translate(540 0)">
+        <rect width="220" height="610" rx="34" fill="#0d223d" stroke="#5ed7f7" stroke-width="4"/>
+        <circle cx="110" cy="305" r="66" fill="#153a58" stroke="#7be3ff" stroke-width="5"/>
+        <path d="M110 252v106M137 269c-12-16-54-16-54 11 0 31 54 17 54 48 0 28-44 30-58 9" fill="none" stroke="#7cf7c6" stroke-width="10" stroke-linecap="round"/>
+        <text x="110" y="105" fill="#d9f6ff" font-size="29" font-weight="700">TOTAL COST</text>
+        <text x="110" y="535" fill="#88aec2" font-size="20">Every attempt</text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(1260 270)" filter="url(#glow)">
+    <circle cx="145" cy="180" r="132" fill="#102a45" stroke="#7cf7c6" stroke-width="6"/>
+    <path d="M145 78l35 60 69 3-34 60 31 61-69 1-36 59-35-60-69-3 34-60-31-61 69-1z" fill="none" stroke="#b7fff0" stroke-width="9"/>
+    <circle cx="145" cy="180" r="42" fill="#7cf7c6" opacity="0.9"/>
+  </g>
+  <text x="104" y="102" fill="#e3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">QUALIFY THE PROBLEM BEFORE THE MODEL</text>
+  <text x="106" y="158" fill="#8eb9ca" font-family="Arial, Helvetica, sans-serif" font-size="27">A controlled frontier experiment needs evidence, limits, and a complete cost ledger.</text>
+</svg>
