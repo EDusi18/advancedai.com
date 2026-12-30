@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>Financing, hardware, and capacity acceptance</title>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0d1e2c"/><stop offset="1" stop-color="#152b3b"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<path d="M190 680H1410M190 220H1410" stroke="#365060" stroke-width="2"/>
+<path d="M510 449H675M917 449H1080" stroke="#6a8694" stroke-width="6" stroke-dasharray="11 15"/>
+<g fill="#142d3d" stroke="#698895" stroke-width="5"><rect x="255" y="313" width="255" height="274" rx="24"/><rect x="675" y="313" width="242" height="274" rx="24"/></g>
+<rect x="1080" y="313" width="265" height="274" rx="24" fill="#193b41" stroke="#82dfbf" stroke-width="7"/>
+<g fill="none" stroke="#aec3cb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M337 385h94v130h-94zM355 420h58m-58 24h58m-58 24h44"/><path d="M737 394h118v34H737zM737 435h118v34H737zM737 476h118v34H737z"/></g>
+<g fill="#82dfbf"><circle cx="836" cy="411" r="4"/><circle cx="836" cy="452" r="4"/><circle cx="836" cy="493" r="4"/></g>
+<path d="m1153 454 43 43 78-91" fill="none" stroke="#82dfbf" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#c5d5dc" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle" letter-spacing="3"><text x="382" y="637">FINANCING</text><text x="796" y="637">HARDWARE</text><text x="1212" y="637" fill="#82dfbf">ACCEPTANCE</text></g>
+</svg>
