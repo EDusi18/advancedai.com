@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Advice stops at a review checkpoint</title><desc id="desc">An amber dashed suggestion approaches a review gate. A separate teal route leaves the gate after review.</desc>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#406477" stroke-opacity=".24"/></pattern><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#132d3a"/><stop offset="1" stop-color="#071721"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect x="96" y="90" width="1408" height="720" rx="36" fill="url(#grid)" stroke="#416371" stroke-opacity=".6"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M220 590h155l140-145h142" stroke="#ffd18b" stroke-width="12" stroke-dasharray="18 24"/><path d="M943 445h111l146-135h179m-35-30 35 30-35 30" stroke="#6ce1d1" stroke-width="12"/></g>
+<circle cx="220" cy="590" r="16" fill="#ffd18b"/><circle cx="800" cy="445" r="130" fill="#102631" stroke="#e6eef0" stroke-width="4"/><circle cx="800" cy="445" r="108" fill="none" stroke="#527786" stroke-width="2"/><path d="m755 445 31 31 59-64" fill="none" stroke="#e6eef0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4"><text x="205" y="670" fill="#ffd18b">SUGGESTION</text><text x="800" y="635" text-anchor="middle" fill="#e6eef0">HUMAN REVIEW</text><text x="1380" y="246" text-anchor="end" fill="#6ce1d1">AUTHORIZED ACTION</text></g>
+</svg>
